@@ -1,0 +1,24 @@
+# Python environments & caches
+backend/.venv/
+backend/.venv312/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Local SQLite databases & generated ML artifacts/data
+backend/*.db
+backend/*.sqlite*
+backend/app/ml/artifacts/
+backend/data/*.csv
+
+# Node & Frontend build outputs
+frontend/node_modules/
+frontend/dist/
+
+# Environment & OS files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

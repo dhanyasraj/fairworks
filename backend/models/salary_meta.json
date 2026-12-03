@@ -1,0 +1,16 @@
+{
+  "model_name": "salary_regressor",
+  "algorithm": "RandomForestRegressor + Quantile GradientBoosting",
+  "version": "1.0.960",
+  "dataset_version": "v1.0",
+  "dataset_source": "FairWork AI Curated Indian Employment Reference Corpus (Demo / Calibrated)",
+  "dataset_last_updated": "2026-11-30",
+  "train_size": 720,
+  "test_size": 240,
+  "mae_lpa": 2.814,
+  "rmse_lpa": 3.955,
+  "r2_score": 0.8836,
+  "mitigated_mae_lpa": 3.125,
+  "mitigated_rmse_lpa": 4.371,
+  "mitigated_r2_score": 0.8578
+}

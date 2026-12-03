@@ -1,0 +1,241 @@
+record_id,role,skills,skill_count,years_experience,experience_level,education,city,location_tier,employment_type,industry,gender,annual_ctc_lpa,pred_original_lpa,pred_mitigated_lpa
+SAL-0837,Business Analyst,"Jira, Requirements Gathering, Stakeholder Management, Excel",4,6.7,Senior (7+ yrs),Diploma,Delhi NCR,Tier 1,Full-time,Consulting,Non-Binary,16.17,14.702,15.408
+SAL-0478,Operations Associate,"Inventory Management, Supply Chain",2,8.9,Senior (7+ yrs),Bachelors,Kochi,Tier 2,Contract,Healthcare,Female,8.74,14.905,14.912
+SAL-0351,Product Manager,"Roadmapping, A/B Testing, User Research, Agile",4,9.6,Senior (7+ yrs),Masters,Bengaluru,Tier 1,Full-time,IT & Software,Female,50.77,43.226,42.162
+SAL-0894,DevOps Engineer,"Prometheus, AWS, Docker, Kubernetes",4,11.3,Senior (7+ yrs),PhD,Mumbai,Tier 1,Full-time,IT & Software,Female,48.23,31.774,30.715
+SAL-0924,DevOps Engineer,"Terraform, Docker, Prometheus, Linux, AWS",5,9.4,Senior (7+ yrs),Bachelors,Hyderabad,Tier 1,Full-time,Healthcare,Non-Binary,30.32,33.367,32.658
+SAL-0262,UI/UX Designer,"Figma, User Research, Prototyping, Wireframing",4,2.8,Mid (3-6 yrs),Masters,Jaipur,Tier 2,Full-time,IT & Software,Male,10.21,9.54,10.319
+SAL-0216,Product Manager,"Product Strategy, SQL, Roadmapping",3,6.6,Senior (7+ yrs),Bachelors,Chennai,Tier 1,Contract,FinTech,Female,29.91,30.796,31.46
+SAL-0335,Data Scientist,"Pandas, Scikit-learn, Python, NLP",4,9.8,Senior (7+ yrs),Diploma,Kochi,Tier 2,Contract,Healthcare,Female,21.81,32.533,33.518
+SAL-0087,Business Analyst,"Requirements Gathering, Jira, SQL, Power BI, Excel",5,4.7,Mid (3-6 yrs),Masters,Delhi NCR,Tier 1,Part-time,Logistics,Male,9.22,11.695,13.122
+SAL-0879,DevOps Engineer,"Prometheus, CI/CD, Linux, Kubernetes, Docker",5,5.0,Mid (3-6 yrs),Masters,Ahmedabad,Tier 2,Full-time,Logistics,Male,17.25,15.72,16.371
+SAL-0577,UI/UX Designer,"Prototyping, Design Systems",2,10.2,Senior (7+ yrs),Masters,Hyderabad,Tier 1,Contract,FinTech,Non-Binary,30.36,23.628,18.981
+SAL-0068,QA Engineer,"Playwright, API Testing, Selenium, Postman",4,9.4,Senior (7+ yrs),Bachelors,Mumbai,Tier 1,Full-time,Logistics,Female,14.96,20.164,18.168
+SAL-0219,DevOps Engineer,"CI/CD, Kubernetes, Linux, Prometheus, Terraform",5,6.0,Mid (3-6 yrs),Masters,Kolkata,Tier 1,Full-time,EdTech,Male,23.43,17.128,17.825
+SAL-0956,Digital Marketing Specialist,"Meta Ads, Content Strategy, CRM",3,2.2,Mid (3-6 yrs),Diploma,Chennai,Tier 1,Full-time,Healthcare,Female,4.34,7.546,8.069
+SAL-0583,Operations Associate,"MIS, SQL",2,4.7,Mid (3-6 yrs),Masters,Chennai,Tier 1,Full-time,Manufacturing,Female,7.64,9.991,10.933
+SAL-0543,Backend Engineer,"PostgreSQL, Kubernetes, Docker, Redis, Python, Node.js",6,2.4,Mid (3-6 yrs),Masters,Kolkata,Tier 1,Full-time,FinTech,Male,13.81,12.083,11.627
+SAL-0031,Software Engineer,"SQL, System Design, Docker, AWS, REST APIs, Git",6,4.1,Mid (3-6 yrs),Bachelors,Mumbai,Tier 1,Full-time,E-Commerce,Male,21.0,16.593,14.261
+SAL-0465,Accountant,"TDS, Auditing, Excel, Tally, Zoho Books",5,2.7,Mid (3-6 yrs),Masters,Jaipur,Tier 2,Full-time,Healthcare,Male,5.38,8.573,8.373
+SAL-0786,Product Manager,"User Research, SQL, Analytics, Agile, A/B Testing",5,12.3,Senior (7+ yrs),Bachelors,Kolkata,Tier 1,Full-time,Consulting,Male,50.07,50.622,48.065
+SAL-0909,DevOps Engineer,"Docker, Prometheus, AWS, Kubernetes, Terraform",5,0.7,Entry (0-2 yrs),Diploma,Ahmedabad,Tier 2,Full-time,IT & Software,Male,6.93,8.501,8.167
+SAL-0914,Customer Support Executive,"Escalation Handling, Excel, Zendesk, Communication",4,2.2,Mid (3-6 yrs),Bachelors,Mumbai,Tier 1,Full-time,EdTech,Male,5.12,5.645,6.586
+SAL-0121,Software Engineer,"System Design, Git, Java, Python, Docker, AWS, REST APIs",7,0.8,Entry (0-2 yrs),Diploma,Mumbai,Tier 1,Full-time,Healthcare,Female,8.24,7.772,7.68
+SAL-0737,Frontend Developer,"React, JavaScript",2,12.3,Senior (7+ yrs),Masters,Hyderabad,Tier 1,Full-time,Manufacturing,Male,31.76,26.649,20.43
+SAL-0343,Operations Associate,"Vendor Coordination, Inventory Management",2,7.1,Senior (7+ yrs),Diploma,Kolkata,Tier 1,Full-time,Consulting,Female,7.7,13.996,12.367
+SAL-0721,Software Engineer,"Git, Docker, SQL, Python, AWS, REST APIs",6,7.2,Senior (7+ yrs),Bachelors,Bengaluru,Tier 1,Full-time,EdTech,Female,29.43,24.175,24.18
+SAL-0024,DevOps Engineer,"Prometheus, Kubernetes",2,7.6,Senior (7+ yrs),Masters,Delhi NCR,Tier 1,Full-time,Healthcare,Male,29.27,22.727,22.521
+SAL-0232,UI/UX Designer,"User Research, Prototyping, Figma, Accessibility",4,6.9,Senior (7+ yrs),Bachelors,Kochi,Tier 2,Contract,Logistics,Male,13.22,13.771,14.762
+SAL-0487,UI/UX Designer,"Design Systems, Figma, Accessibility, Prototyping, Wireframing",5,8.3,Senior (7+ yrs),Masters,Hyderabad,Tier 1,Full-time,FinTech,Male,31.06,20.43,18.529
+SAL-0950,Data Scientist,"Deep Learning, Scikit-learn, Machine Learning, MLOps, SQL",5,7.5,Senior (7+ yrs),Bachelors,Hyderabad,Tier 1,Full-time,IT & Software,Male,32.33,26.565,21.495
+SAL-0071,Digital Marketing Specialist,"SEO, CRM",2,8.2,Senior (7+ yrs),Masters,Bengaluru,Tier 1,Full-time,IT & Software,Male,18.96,18.183,17.675
+SAL-0603,Backend Engineer,"Node.js, Microservices, Docker, Python, AWS, Redis, Kubernetes",7,7.8,Senior (7+ yrs),Bachelors,Pune,Tier 1,Contract,E-Commerce,Male,34.24,28.118,29.201
+SAL-0108,Backend Engineer,"Node.js, AWS, Microservices, Python, PostgreSQL, Redis, Docker",7,11.4,Senior (7+ yrs),Masters,Bengaluru,Tier 1,Contract,Logistics,Female,39.85,32.504,31.081
+SAL-0623,QA Engineer,"Playwright, CI/CD, Selenium, Postman, API Testing",5,9.5,Senior (7+ yrs),Masters,Pune,Tier 1,Full-time,IT & Software,Female,27.47,21.349,18.919
+SAL-0166,Software Engineer,"REST APIs, Java, Git, Docker, System Design",5,1.5,Entry (0-2 yrs),Bachelors,Ahmedabad,Tier 2,Full-time,Manufacturing,Female,6.62,7.524,7.278
+SAL-0831,Product Manager,"Roadmapping, Product Strategy, Analytics",3,0.1,Entry (0-2 yrs),Bachelors,Delhi NCR,Tier 1,Internship,FinTech,Male,3.28,2.707,3.006
+SAL-0709,Data Analyst,"Power BI, Tableau, Python, Data Cleaning, Excel",5,4.6,Mid (3-6 yrs),Bachelors,Jaipur,Tier 2,Contract,FinTech,Male,12.25,13.853,13.595
+SAL-0317,Frontend Developer,"Redux, TypeScript, JavaScript",3,1.2,Entry (0-2 yrs),Bachelors,Delhi NCR,Tier 1,Full-time,Healthcare,Non-Binary,6.91,7.486,7.413
+SAL-0060,Accountant,"Tally, Excel",2,9.0,Senior (7+ yrs),PhD,Pune,Tier 1,Contract,Logistics,Female,12.43,14.414,15.251
+SAL-0169,Data Analyst,"Tableau, Excel, Power BI",3,8.2,Senior (7+ yrs),Masters,Ahmedabad,Tier 2,Full-time,Consulting,Female,18.95,17.438,17.421
+SAL-0917,Frontend Developer,"JavaScript, Testing, Redux",3,8.1,Senior (7+ yrs),Bachelors,Delhi NCR,Tier 1,Full-time,IT & Software,Non-Binary,20.55,18.989,18.847
+SAL-0530,Data Scientist,"NLP, Python",2,11.8,Senior (7+ yrs),Bachelors,Pune,Tier 1,Full-time,FinTech,Female,35.46,37.88,37.582
+SAL-0040,HR Executive,"Payroll, Compliance, Onboarding, Excel, HRIS, Recruitment, Stakeholder Management",7,3.5,Mid (3-6 yrs),Masters,Chennai,Tier 1,Full-time,Manufacturing,Female,8.6,7.846,7.323
+SAL-0663,Backend Engineer,"Kubernetes, Redis",2,0.4,Entry (0-2 yrs),Bachelors,Kolkata,Tier 1,Full-time,Manufacturing,Female,5.92,5.679,7.198
+SAL-0650,Data Scientist,"NLP, Deep Learning, SQL, Machine Learning, Python, Pandas",6,11.1,Senior (7+ yrs),Bachelors,Hyderabad,Tier 1,Full-time,Logistics,Male,32.29,38.974,38.506
+SAL-0159,DevOps Engineer,"Linux, CI/CD, Terraform",3,0.0,Entry (0-2 yrs),Bachelors,Jaipur,Tier 2,Internship,FinTech,Male,1.8,1.909,2.564
+SAL-0946,Software Engineer,"Git, REST APIs, Python, Java, AWS, Docker",6,10.2,Senior (7+ yrs),Bachelors,Ahmedabad,Tier 2,Contract,Consulting,Male,29.73,27.19,27.544
+SAL-0291,Product Manager,"Roadmapping, Agile, User Research",3,1.6,Entry (0-2 yrs),Masters,Bengaluru,Tier 1,Full-time,Manufacturing,Female,14.48,13.656,11.433
+SAL-0137,Frontend Developer,"JavaScript, React, Testing",3,12.0,Senior (7+ yrs),Diploma,Hyderabad,Tier 1,Full-time,Healthcare,Female,23.3,24.316,20.267
+SAL-0751,Software Engineer,"Docker, AWS",2,5.5,Mid (3-6 yrs),Bachelors,Delhi NCR,Tier 1,Contract,E-Commerce,Male,17.53,20.178,20.582
+SAL-0666,Product Manager,"Agile, SQL, Roadmapping, Product Strategy",4,12.4,Senior (7+ yrs),Bachelors,Chennai,Tier 1,Full-time,Consulting,Male,57.28,48.51,46.928
+SAL-0888,Backend Engineer,"Docker, AWS",2,5.9,Mid (3-6 yrs),Bachelors,Mumbai,Tier 1,Contract,Consulting,Male,21.07,20.461,24.342
+SAL-0910,HR Executive,"Payroll, HRIS",2,7.2,Senior (7+ yrs),Bachelors,Pune,Tier 1,Full-time,EdTech,Female,10.23,15.232,14.818
+SAL-0245,Data Scientist,"Deep Learning, MLOps, Machine Learning, Scikit-learn, Pandas, Python",6,4.2,Mid (3-6 yrs),Masters,Jaipur,Tier 2,Full-time,EdTech,Female,17.19,16.731,15.068
+SAL-0299,Customer Support Executive,"Ticketing, Escalation Handling",2,3.1,Mid (3-6 yrs),Masters,Jaipur,Tier 2,Full-time,Logistics,Female,3.6,7.307,6.771
+SAL-0440,Data Scientist,"NLP, SQL, Pandas",3,11.0,Senior (7+ yrs),Bachelors,Pune,Tier 1,Full-time,FinTech,Male,47.82,38.195,37.784
+SAL-0524,Customer Support Executive,"Zendesk, Excel, Escalation Handling, Communication, Ticketing, CRM",6,2.7,Mid (3-6 yrs),Masters,Hyderabad,Tier 1,Full-time,Manufacturing,Female,5.67,6.937,6.37
+SAL-0140,Data Scientist,"Deep Learning, SQL, Machine Learning, Scikit-learn",4,12.1,Senior (7+ yrs),Masters,Pune,Tier 1,Full-time,Consulting,Male,52.31,35.32,32.907
+SAL-0706,Software Engineer,"Java, Docker, Git, REST APIs",4,11.4,Senior (7+ yrs),Masters,Chennai,Tier 1,Full-time,Consulting,Female,35.62,31.686,29.313
+SAL-0668,QA Engineer,"API Testing, Playwright, Selenium, SQL",4,7.0,Senior (7+ yrs),Masters,Kochi,Tier 2,Full-time,E-Commerce,Male,17.05,14.354,15.004
+SAL-0077,Frontend Developer,"Next.js, HTML/CSS, JavaScript, React",4,10.7,Senior (7+ yrs),Bachelors,Delhi NCR,Tier 1,Part-time,Healthcare,Female,15.8,21.416,20.571
+SAL-0261,Product Manager,"Product Strategy, A/B Testing, Analytics, Roadmapping",4,10.6,Senior (7+ yrs),PhD,Bengaluru,Tier 1,Full-time,Manufacturing,Female,44.42,43.425,43.225
+SAL-0236,Digital Marketing Specialist,"SEO, Google Analytics, Google Ads, Meta Ads, CRM",5,9.4,Senior (7+ yrs),Diploma,Ahmedabad,Tier 2,Full-time,E-Commerce,Male,14.9,17.361,16.1
+SAL-0757,UI/UX Designer,"Prototyping, Design Systems, Figma",3,5.3,Mid (3-6 yrs),Bachelors,Pune,Tier 1,Contract,Manufacturing,Female,10.11,12.768,12.931
+SAL-0175,HR Executive,"Compliance, Recruitment, HRIS, Excel",4,5.8,Mid (3-6 yrs),Bachelors,Bengaluru,Tier 1,Contract,E-Commerce,Male,13.23,12.858,12.965
+SAL-0267,Business Analyst,"Stakeholder Management, SQL, Power BI, Jira, Requirements Gathering, Excel",6,0.2,Entry (0-2 yrs),Bachelors,Delhi NCR,Tier 1,Internship,FinTech,Male,1.91,1.85,2.497
+SAL-0458,QA Engineer,"Selenium, SQL, Playwright, Python",4,12.2,Senior (7+ yrs),Bachelors,Bengaluru,Tier 1,Full-time,Logistics,Male,26.25,24.657,21.296
+SAL-0064,Data Analyst,"Python, Statistics, Data Cleaning, Excel, Tableau",5,8.5,Senior (7+ yrs),Diploma,Hyderabad,Tier 1,Full-time,Healthcare,Female,16.64,20.433,18.327
+SAL-0850,HR Executive,"HRIS, Recruitment",2,12.4,Senior (7+ yrs),Bachelors,Pune,Tier 1,Full-time,Logistics,Male,16.1,20.171,17.429
+SAL-0550,HR Executive,"Excel, Onboarding, HRIS, Payroll, Stakeholder Management",5,4.7,Mid (3-6 yrs),Bachelors,Chennai,Tier 1,Full-time,EdTech,Male,8.9,10.955,11.692
+SAL-0576,Product Manager,"Analytics, User Research, Roadmapping, A/B Testing, Agile, Product Strategy",6,3.3,Mid (3-6 yrs),Bachelors,Kolkata,Tier 1,Contract,Logistics,Female,14.01,20.335,17.058
+SAL-0793,Operations Associate,"MIS, Vendor Coordination",2,7.6,Senior (7+ yrs),Bachelors,Kolkata,Tier 1,Full-time,E-Commerce,Male,10.15,15.035,12.471
+SAL-0651,Product Manager,"Analytics, Product Strategy",2,7.0,Senior (7+ yrs),Bachelors,Mumbai,Tier 1,Full-time,Manufacturing,Non-Binary,24.31,28.503,29.806
+SAL-0636,Product Manager,"Agile, Roadmapping, User Research, Product Strategy, Analytics, A/B Testing",6,1.5,Entry (0-2 yrs),Bachelors,Kolkata,Tier 1,Full-time,Logistics,Female,11.55,13.394,11.452
+SAL-0324,DevOps Engineer,"Kubernetes, Linux, Terraform, CI/CD, Prometheus, Docker, AWS",7,0.3,Entry (0-2 yrs),Masters,Hyderabad,Tier 1,Full-time,Consulting,Male,11.01,8.322,7.695
+SAL-0689,Customer Support Executive,"Ticketing, Excel, Zendesk",3,1.4,Entry (0-2 yrs),Masters,Ahmedabad,Tier 2,Contract,Logistics,Female,2.8,3.592,4.518
+SAL-0449,Customer Support Executive,"Excel, Ticketing",2,1.3,Entry (0-2 yrs),PhD,Jaipur,Tier 2,Contract,FinTech,Male,4.12,3.336,4.175
+SAL-0089,Customer Support Executive,"Ticketing, Communication, CRM, Excel",4,1.2,Entry (0-2 yrs),Masters,Jaipur,Tier 2,Part-time,FinTech,Male,2.25,3.85,4.292
+SAL-0661,Software Engineer,"REST APIs, AWS, System Design, Docker, SQL",5,4.7,Mid (3-6 yrs),Masters,Mumbai,Tier 1,Full-time,EdTech,Non-Binary,19.44,19.627,19.198
+SAL-0210,Accountant,"GST, Zoho Books",2,4.2,Mid (3-6 yrs),Bachelors,Pune,Tier 1,Full-time,Healthcare,Male,8.25,9.777,9.634
+SAL-0916,Software Engineer,"SQL, Docker, REST APIs, System Design, AWS",5,9.8,Senior (7+ yrs),Bachelors,Kolkata,Tier 1,Full-time,Manufacturing,Male,22.1,29.073,29.274
+SAL-0282,Business Analyst,"SQL, Excel, Requirements Gathering",3,0.3,Entry (0-2 yrs),Bachelors,Jaipur,Tier 2,Full-time,Logistics,Male,3.74,4.171,4.66
+SAL-0500,Data Scientist,"Deep Learning, SQL, Pandas, MLOps, Scikit-learn",5,0.5,Entry (0-2 yrs),Bachelors,Pune,Tier 1,Contract,Manufacturing,Female,5.84,6.711,6.227
+SAL-0494,Customer Support Executive,"Excel, Escalation Handling",2,12.3,Senior (7+ yrs),Bachelors,Delhi NCR,Tier 1,Full-time,Consulting,Male,13.31,15.359,17.0
+SAL-0255,Accountant,"Zoho Books, Auditing, TDS, Financial Reporting, GST, Tally, Excel",7,5.6,Mid (3-6 yrs),Bachelors,Kochi,Tier 2,Full-time,Manufacturing,Female,8.23,11.271,11.05
+SAL-0596,Digital Marketing Specialist,"Google Ads, Google Analytics",2,10.8,Senior (7+ yrs),Diploma,Ahmedabad,Tier 2,Full-time,FinTech,Male,13.59,18.086,16.722
+SAL-0622,UI/UX Designer,"Design Systems, Accessibility",2,0.2,Entry (0-2 yrs),Bachelors,Ahmedabad,Tier 2,Internship,Consulting,Female,1.8,1.818,2.358
+SAL-0729,DevOps Engineer,"AWS, Prometheus, Docker, Linux, Terraform",5,11.2,Senior (7+ yrs),Masters,Jaipur,Tier 2,Full-time,Manufacturing,Female,28.37,28.375,26.752
+SAL-0681,Product Manager,"Analytics, SQL, Roadmapping, Agile, Product Strategy, A/B Testing",6,4.9,Mid (3-6 yrs),Masters,Delhi NCR,Tier 1,Full-time,Consulting,Female,31.26,29.078,25.858
+SAL-0097,UI/UX Designer,"Figma, Accessibility",2,5.8,Mid (3-6 yrs),Bachelors,Delhi NCR,Tier 1,Full-time,Manufacturing,Non-Binary,10.88,13.877,14.655
+SAL-0606,Product Manager,"Analytics, A/B Testing, User Research",3,6.4,Senior (7+ yrs),Bachelors,Kolkata,Tier 1,Full-time,FinTech,Male,30.46,29.08,28.772
+SAL-0424,Data Analyst,"Statistics, Power BI, Excel, Tableau, Data Cleaning",5,10.4,Senior (7+ yrs),Bachelors,Hyderabad,Tier 1,Full-time,Manufacturing,Male,26.17,22.032,21.197
+SAL-0815,Data Scientist,"Deep Learning, Pandas, Scikit-learn, SQL",4,12.3,Senior (7+ yrs),Bachelors,Kochi,Tier 2,Full-time,Healthcare,Male,33.73,36.84,36.909
+SAL-0519,DevOps Engineer,"Prometheus, Linux, Terraform",3,3.1,Mid (3-6 yrs),Bachelors,Kolkata,Tier 1,Full-time,Manufacturing,Female,11.5,10.754,9.343
+SAL-0771,Product Manager,"User Research, Roadmapping, A/B Testing, Product Strategy, SQL",5,8.1,Senior (7+ yrs),Bachelors,Delhi NCR,Tier 1,Contract,Logistics,Female,28.71,32.666,33.322
+SAL-0287,Frontend Developer,"HTML/CSS, React, Next.js, Tailwind CSS, Testing",5,7.4,Senior (7+ yrs),Bachelors,Delhi NCR,Tier 1,Full-time,Manufacturing,Female,17.92,19.089,17.399
+SAL-0598,Operations Associate,"Vendor Coordination, Inventory Management",2,0.2,Entry (0-2 yrs),Bachelors,Kochi,Tier 2,Internship,E-Commerce,Male,1.8,1.804,2.249
+SAL-0763,Operations Associate,"Excel, MIS, Supply Chain, Inventory Management",4,4.1,Mid (3-6 yrs),Masters,Chennai,Tier 1,Full-time,Manufacturing,Male,7.85,8.214,8.768
+SAL-0073,Operations Associate,"Inventory Management, MIS, Excel",3,3.8,Mid (3-6 yrs),Bachelors,Chennai,Tier 1,Full-time,FinTech,Male,7.81,8.368,9.48
+SAL-0560,Data Scientist,"Scikit-learn, Machine Learning",2,9.4,Senior (7+ yrs),Diploma,Pune,Tier 1,Full-time,FinTech,Male,34.04,36.214,34.689
+SAL-0045,Accountant,"Zoho Books, GST, TDS, Excel, Financial Reporting",5,2.2,Mid (3-6 yrs),Diploma,Kochi,Tier 2,Full-time,Manufacturing,Non-Binary,3.97,7.061,7.564
+SAL-0571,Software Engineer,"SQL, REST APIs, AWS, Git, Python, Docker",6,8.4,Senior (7+ yrs),Bachelors,Mumbai,Tier 1,Contract,Consulting,Male,27.45,27.122,26.608
+SAL-0199,Data Analyst,"Excel, Python, SQL",3,1.7,Entry (0-2 yrs),Bachelors,Ahmedabad,Tier 2,Full-time,E-Commerce,Male,6.08,7.313,7.835
+SAL-0898,Operations Associate,"MIS, Supply Chain, SQL, Excel, Inventory Management",5,1.0,Entry (0-2 yrs),Masters,Kochi,Tier 2,Internship,IT & Software,Male,1.8,1.998,1.86
+SAL-0281,Digital Marketing Specialist,"Meta Ads, CRM, Google Analytics, SEO, Content Strategy, Google Ads",6,6.6,Senior (7+ yrs),Bachelors,Delhi NCR,Tier 1,Full-time,Consulting,Male,13.67,14.746,14.396
+SAL-0491,Digital Marketing Specialist,"CRM, Google Ads, Google Analytics, Meta Ads, SEO, Content Strategy",6,2.9,Mid (3-6 yrs),Masters,Bengaluru,Tier 1,Full-time,Logistics,Non-Binary,8.34,9.065,8.564
+SAL-0533,QA Engineer,"API Testing, Playwright, Postman, CI/CD, Python, SQL, Selenium",7,0.7,Entry (0-2 yrs),Masters,Kolkata,Tier 1,Contract,Manufacturing,Male,5.28,7.185,7.625
+SAL-0266,Digital Marketing Specialist,"SEO, Content Strategy, Google Ads, CRM, Google Analytics",5,0.4,Entry (0-2 yrs),Bachelors,Ahmedabad,Tier 2,Contract,EdTech,Female,3.16,5.042,6.001
+SAL-0619,Data Analyst,"Statistics, Python",2,4.4,Mid (3-6 yrs),Bachelors,Ahmedabad,Tier 2,Full-time,Consulting,Female,10.55,13.286,14.237
+SAL-0251,Digital Marketing Specialist,"Meta Ads, Google Analytics, CRM, Google Ads",4,4.0,Mid (3-6 yrs),Bachelors,Delhi NCR,Tier 1,Full-time,FinTech,Female,11.08,12.125,11.385
+SAL-0322,UI/UX Designer,"Figma, User Research",2,1.2,Entry (0-2 yrs),Bachelors,Ahmedabad,Tier 2,Full-time,E-Commerce,Female,5.58,5.979,6.648
+SAL-0327,Business Analyst,"Jira, Requirements Gathering, Stakeholder Management",3,0.3,Entry (0-2 yrs),Bachelors,Hyderabad,Tier 1,Full-time,E-Commerce,Male,6.39,5.14,5.883
+SAL-0345,Accountant,"GST, TDS, Zoho Books, Auditing, Tally, Financial Reporting, Excel",7,6.8,Senior (7+ yrs),Masters,Bengaluru,Tier 1,Full-time,FinTech,Female,19.42,13.567,13.73
+SAL-0617,Frontend Developer,"Next.js, Redux, Tailwind CSS",3,11.3,Senior (7+ yrs),Masters,Pune,Tier 1,Full-time,Consulting,Female,31.85,29.568,27.892
+SAL-0719,Customer Support Executive,"Excel, Ticketing, Escalation Handling",3,2.8,Mid (3-6 yrs),Bachelors,Kolkata,Tier 1,Full-time,FinTech,Female,4.53,7.165,6.902
+SAL-0356,Digital Marketing Specialist,"Meta Ads, CRM, Content Strategy, SEO, Google Analytics, Google Ads",6,5.2,Mid (3-6 yrs),Bachelors,Ahmedabad,Tier 2,Full-time,Healthcare,Male,9.09,12.259,12.619
+SAL-0604,Data Analyst,"Excel, Power BI, Statistics, Python, Tableau, Data Cleaning, SQL",7,6.2,Senior (7+ yrs),Bachelors,Mumbai,Tier 1,Full-time,Healthcare,Male,19.92,16.372,15.983
+SAL-0698,QA Engineer,"Selenium, CI/CD, Python, Playwright",4,11.5,Senior (7+ yrs),Bachelors,Kochi,Tier 2,Full-time,EdTech,Female,15.78,19.507,18.426
+SAL-0579,DevOps Engineer,"CI/CD, Prometheus, Docker, Kubernetes, AWS",5,0.7,Entry (0-2 yrs),Bachelors,Kolkata,Tier 1,Full-time,EdTech,Male,8.11,8.191,8.362
+SAL-0903,Backend Engineer,"PostgreSQL, Redis, Kubernetes, Docker, Microservices, Node.js, Python",7,5.9,Mid (3-6 yrs),Masters,Pune,Tier 1,Part-time,E-Commerce,Male,18.0,20.343,21.901
+SAL-0827,Frontend Developer,"Next.js, Redux, Tailwind CSS, Testing, JavaScript, React, TypeScript",7,2.6,Mid (3-6 yrs),Masters,Delhi NCR,Tier 1,Full-time,Manufacturing,Female,11.31,11.066,9.397
+SAL-0507,Business Analyst,"Jira, SQL",2,2.1,Mid (3-6 yrs),Diploma,Delhi NCR,Tier 1,Full-time,Consulting,Female,7.2,9.605,9.823
+SAL-0862,UI/UX Designer,"Figma, Accessibility, User Research, Wireframing, Prototyping, Design Systems",6,7.5,Senior (7+ yrs),Bachelors,Ahmedabad,Tier 2,Full-time,E-Commerce,Non-Binary,14.17,16.036,16.425
+SAL-0061,Software Engineer,"Java, System Design, Git, SQL, AWS, Docker, Python",7,0.3,Entry (0-2 yrs),PhD,Mumbai,Tier 1,Internship,Healthcare,Female,2.61,2.162,2.434
+SAL-0865,HR Executive,"HRIS, Compliance, Recruitment, Onboarding, Excel",5,1.9,Entry (0-2 yrs),Diploma,Jaipur,Tier 2,Full-time,Consulting,Female,4.09,5.823,6.437
+SAL-0959,Customer Support Executive,"Excel, Escalation Handling, CRM",3,2.6,Mid (3-6 yrs),Bachelors,Kolkata,Tier 1,Contract,Consulting,Male,3.47,6.097,6.691
+SAL-0450,Accountant,"GST, Excel, Auditing",3,1.7,Entry (0-2 yrs),Bachelors,Pune,Tier 1,Full-time,E-Commerce,Male,5.62,6.448,6.2
+SAL-0744,DevOps Engineer,"Linux, CI/CD, Terraform",3,3.2,Mid (3-6 yrs),Diploma,Hyderabad,Tier 1,Full-time,Logistics,Female,10.3,9.627,9.619
+SAL-0067,UI/UX Designer,"Accessibility, Design Systems, Prototyping",3,4.6,Mid (3-6 yrs),Diploma,Hyderabad,Tier 1,Full-time,FinTech,Male,12.5,12.605,13.248
+SAL-0870,Accountant,"GST, Zoho Books",2,5.5,Mid (3-6 yrs),Masters,Hyderabad,Tier 1,Full-time,FinTech,Male,12.2,13.105,12.814
+SAL-0364,Data Analyst,"SQL, Excel, Power BI, Statistics, Tableau",5,11.7,Senior (7+ yrs),Bachelors,Hyderabad,Tier 1,Full-time,Healthcare,Female,29.71,22.43,21.743
+SAL-0568,Operations Associate,"SQL, Vendor Coordination, Excel, Inventory Management, Supply Chain, MIS",6,6.9,Senior (7+ yrs),Diploma,Bengaluru,Tier 1,Contract,Manufacturing,Male,9.55,13.095,12.045
+SAL-0546,Product Manager,"User Research, SQL, A/B Testing, Product Strategy, Agile",5,6.9,Senior (7+ yrs),Bachelors,Kolkata,Tier 1,Full-time,Logistics,Female,23.08,31.622,32.097
+SAL-0900,Accountant,"Excel, Tally, Auditing, Financial Reporting, TDS, Zoho Books",6,3.8,Mid (3-6 yrs),Bachelors,Chennai,Tier 1,Full-time,IT & Software,Non-Binary,9.33,9.617,11.217
+SAL-0426,Product Manager,"Agile, Product Strategy, SQL, User Research, Analytics, A/B Testing",6,2.1,Mid (3-6 yrs),Bachelors,Chennai,Tier 1,Full-time,Consulting,Male,14.01,17.083,16.274
+SAL-0847,UI/UX Designer,"Prototyping, User Research",2,6.9,Senior (7+ yrs),Bachelors,Hyderabad,Tier 1,Full-time,E-Commerce,Male,18.35,15.601,16.367
+SAL-0293,QA Engineer,"Postman, SQL, Selenium, CI/CD, Python, Playwright",6,3.9,Mid (3-6 yrs),Bachelors,Kolkata,Tier 1,Full-time,EdTech,Male,8.2,10.734,11.762
+SAL-0111,Product Manager,"Roadmapping, User Research, SQL",3,0.9,Entry (0-2 yrs),Bachelors,Delhi NCR,Tier 1,Contract,FinTech,Female,12.81,11.351,10.36
+SAL-0412,UI/UX Designer,"Wireframing, Figma, User Research, Accessibility, Prototyping, Design Systems",6,4.2,Mid (3-6 yrs),Bachelors,Ahmedabad,Tier 2,Full-time,Healthcare,Female,10.93,9.69,10.365
+SAL-0731,Digital Marketing Specialist,"CRM, Meta Ads",2,10.9,Senior (7+ yrs),Bachelors,Delhi NCR,Tier 1,Full-time,Healthcare,Male,17.97,19.291,19.6
+SAL-0307,UI/UX Designer,"Design Systems, Accessibility, Wireframing, Prototyping, Figma",5,2.4,Mid (3-6 yrs),Bachelors,Hyderabad,Tier 1,Full-time,Healthcare,Female,8.94,8.925,8.79
+SAL-0372,Business Analyst,"Requirements Gathering, Excel, Jira, Power BI, Stakeholder Management",5,2.2,Mid (3-6 yrs),Diploma,Ahmedabad,Tier 2,Full-time,E-Commerce,Female,7.62,7.692,8.549
+SAL-0535,HR Executive,"Payroll, Onboarding, Compliance, Recruitment, Excel, HRIS, Stakeholder Management",7,9.3,Senior (7+ yrs),Bachelors,Kochi,Tier 2,Full-time,Consulting,Male,14.15,14.942,15.286
+SAL-0193,Operations Associate,"Vendor Coordination, Inventory Management",2,9.5,Senior (7+ yrs),PhD,Chennai,Tier 1,Part-time,IT & Software,Non-Binary,7.08,16.308,15.607
+SAL-0366,Product Manager,"SQL, Analytics, Product Strategy, A/B Testing, Roadmapping",5,2.6,Mid (3-6 yrs),Bachelors,Ahmedabad,Tier 2,Contract,EdTech,Male,14.0,19.073,16.917
+SAL-0908,QA Engineer,"Playwright, Postman, Python",3,9.7,Senior (7+ yrs),Diploma,Mumbai,Tier 1,Full-time,FinTech,Male,21.02,24.446,22.847
+SAL-0599,Customer Support Executive,"Ticketing, Communication, CRM, Escalation Handling, Excel",5,8.0,Senior (7+ yrs),Bachelors,Jaipur,Tier 2,Full-time,IT & Software,Female,7.24,8.979,9.076
+SAL-0381,Product Manager,"Analytics, A/B Testing, Agile, SQL, Roadmapping, User Research, Product Strategy",7,8.3,Senior (7+ yrs),Bachelors,Mumbai,Tier 1,Full-time,FinTech,Female,45.13,33.773,34.565
+SAL-0632,Frontend Developer,"Tailwind CSS, TypeScript",2,10.6,Senior (7+ yrs),Bachelors,Ahmedabad,Tier 2,Contract,IT & Software,Male,18.45,19.962,18.978
+SAL-0138,Backend Engineer,"Docker, Redis, Node.js, Kubernetes, Python, PostgreSQL, AWS",7,10.4,Senior (7+ yrs),Bachelors,Mumbai,Tier 1,Full-time,IT & Software,Female,37.82,34.381,34.528
+SAL-0515,Data Scientist,"Deep Learning, Scikit-learn, Machine Learning, Pandas, MLOps",5,3.8,Mid (3-6 yrs),Bachelors,Kochi,Tier 2,Full-time,Healthcare,Male,17.32,15.776,13.71
+SAL-0443,QA Engineer,"CI/CD, Postman, Selenium, API Testing, SQL, Playwright",6,0.3,Entry (0-2 yrs),Bachelors,Kolkata,Tier 1,Internship,FinTech,Male,1.8,1.849,2.153
+SAL-0892,UI/UX Designer,"Design Systems, Prototyping, User Research, Figma",4,12.2,Senior (7+ yrs),Bachelors,Jaipur,Tier 2,Part-time,Manufacturing,Male,12.16,18.698,16.94
+SAL-0717,Business Analyst,"Stakeholder Management, Requirements Gathering",2,10.3,Senior (7+ yrs),Bachelors,Pune,Tier 1,Full-time,IT & Software,Non-Binary,25.03,23.902,19.174
+SAL-0713,QA Engineer,"CI/CD, Python, Playwright, SQL, Postman",5,2.6,Mid (3-6 yrs),Masters,Chennai,Tier 1,Full-time,Consulting,Female,9.95,10.804,9.945
+SAL-0531,Product Manager,"Product Strategy, Roadmapping",2,10.3,Senior (7+ yrs),Bachelors,Mumbai,Tier 1,Full-time,E-Commerce,Male,53.24,45.165,44.123
+SAL-0486,Product Manager,"A/B Testing, SQL, Agile, User Research, Roadmapping",5,0.1,Entry (0-2 yrs),Masters,Chennai,Tier 1,Full-time,IT & Software,Male,12.07,10.699,9.965
+SAL-0856,Software Engineer,"AWS, Python, Docker, Git, REST APIs, Java",6,7.7,Senior (7+ yrs),Bachelors,Ahmedabad,Tier 2,Full-time,EdTech,Female,18.83,23.549,23.323
+SAL-0532,UI/UX Designer,"Wireframing, Figma, Prototyping, Accessibility",4,11.6,Senior (7+ yrs),Bachelors,Kochi,Tier 2,Full-time,FinTech,Female,24.35,20.372,17.994
+SAL-0897,Business Analyst,"SQL, Jira, Requirements Gathering, Stakeholder Management",4,0.4,Entry (0-2 yrs),Masters,Hyderabad,Tier 1,Full-time,Logistics,Male,5.79,5.365,6.106
+SAL-0079,Data Analyst,"Excel, Power BI, SQL",3,9.1,Senior (7+ yrs),Masters,Kolkata,Tier 1,Full-time,EdTech,Female,18.43,21.392,20.601
+SAL-0939,DevOps Engineer,"Linux, Terraform",2,9.1,Senior (7+ yrs),Bachelors,Ahmedabad,Tier 2,Part-time,Logistics,Female,11.39,18.231,17.267
+SAL-0845,Data Scientist,"Scikit-learn, Pandas, MLOps, Machine Learning",4,9.7,Senior (7+ yrs),Masters,Kochi,Tier 2,Full-time,Healthcare,Male,32.14,31.206,28.209
+SAL-0588,Backend Engineer,"Redis, Docker, Kubernetes, AWS",4,3.6,Mid (3-6 yrs),Bachelors,Mumbai,Tier 1,Full-time,Consulting,Male,18.1,15.261,14.464
+SAL-0451,Software Engineer,"SQL, System Design, Java",3,7.8,Senior (7+ yrs),Masters,Mumbai,Tier 1,Full-time,IT & Software,Male,30.48,19.989,20.009
+SAL-0616,Software Engineer,"System Design, SQL, Python, Docker, Java, REST APIs, Git",7,5.0,Mid (3-6 yrs),Bachelors,Ahmedabad,Tier 2,Full-time,IT & Software,Male,16.2,17.834,17.241
+SAL-0537,Business Analyst,"Power BI, Jira, SQL, Requirements Gathering",4,0.2,Entry (0-2 yrs),Bachelors,Delhi NCR,Tier 1,Internship,Consulting,Male,1.8,1.866,2.414
+SAL-0452,Frontend Developer,"Testing, TypeScript, Redux",3,8.1,Senior (7+ yrs),Diploma,Jaipur,Tier 2,Full-time,E-Commerce,Female,13.85,16.654,17.321
+SAL-0066,Product Manager,"Analytics, User Research",2,7.2,Senior (7+ yrs),PhD,Kolkata,Tier 1,Full-time,FinTech,Female,42.04,31.311,31.47
+SAL-0142,UI/UX Designer,"Figma, Accessibility",2,0.2,Entry (0-2 yrs),Masters,Kochi,Tier 2,Internship,Healthcare,Male,1.8,1.815,2.254
+SAL-0200,Data Scientist,"NLP, Deep Learning, SQL",3,1.4,Entry (0-2 yrs),Diploma,Hyderabad,Tier 1,Full-time,Manufacturing,Male,8.5,8.375,6.674
+SAL-0362,Frontend Developer,"React, TypeScript, JavaScript, HTML/CSS",4,3.7,Mid (3-6 yrs),Diploma,Kochi,Tier 2,Full-time,IT & Software,Female,9.05,10.568,11.89
+SAL-0704,Customer Support Executive,"Communication, CRM, Excel, Ticketing",4,6.0,Mid (3-6 yrs),Masters,Delhi NCR,Tier 1,Full-time,Manufacturing,Male,8.71,7.123,8.106
+SAL-0637,UI/UX Designer,"Figma, Accessibility, Prototyping",3,9.0,Senior (7+ yrs),Bachelors,Delhi NCR,Tier 1,Contract,E-Commerce,Female,18.52,19.782,20.135
+SAL-0278,QA Engineer,"Playwright, Postman, CI/CD, Python, Selenium",5,10.2,Senior (7+ yrs),Masters,Kochi,Tier 2,Full-time,FinTech,Male,23.29,23.272,19.994
+SAL-0360,Accountant,"Financial Reporting, TDS, GST, Excel, Auditing, Tally, Zoho Books",7,4.3,Mid (3-6 yrs),Masters,Chennai,Tier 1,Contract,E-Commerce,Male,12.3,11.637,11.73
+SAL-0211,Software Engineer,"System Design, Git, Java, REST APIs, Docker, SQL",6,6.3,Senior (7+ yrs),Bachelors,Delhi NCR,Tier 1,Full-time,IT & Software,Female,23.28,18.891,19.687
+SAL-0802,UI/UX Designer,"Wireframing, Figma",2,6.5,Senior (7+ yrs),Bachelors,Ahmedabad,Tier 2,Full-time,Logistics,Non-Binary,11.15,13.602,14.147
+SAL-0276,Product Manager,"A/B Testing, User Research, SQL, Roadmapping, Agile, Product Strategy",6,1.5,Entry (0-2 yrs),Bachelors,Chennai,Tier 1,Full-time,Healthcare,Male,12.27,13.684,11.904
+SAL-0050,Data Scientist,"Pandas, SQL, Scikit-learn",3,11.1,Senior (7+ yrs),Masters,Chennai,Tier 1,Full-time,Manufacturing,Male,40.67,34.378,32.689
+SAL-0697,UI/UX Designer,"User Research, Accessibility, Wireframing, Figma",4,6.7,Senior (7+ yrs),Diploma,Pune,Tier 1,Full-time,E-Commerce,Female,12.78,15.024,14.837
+SAL-0214,Data Analyst,"Tableau, Data Cleaning, SQL, Python, Statistics, Excel, Power BI",7,5.3,Mid (3-6 yrs),Masters,Mumbai,Tier 1,Full-time,EdTech,Male,23.8,15.126,15.688
+SAL-0592,UI/UX Designer,"Prototyping, Design Systems, User Research, Wireframing, Accessibility, Figma",6,7.8,Senior (7+ yrs),Bachelors,Kochi,Tier 2,Full-time,IT & Software,Male,14.5,16.345,16.674
+SAL-0740,Data Scientist,"SQL, NLP, Scikit-learn, Machine Learning, Pandas, Python, Deep Learning",7,6.4,Senior (7+ yrs),Bachelors,Chennai,Tier 1,Part-time,IT & Software,Female,16.45,20.429,19.616
+SAL-0867,Business Analyst,"SQL, Jira, Power BI, Stakeholder Management, Requirements Gathering, Excel",6,11.8,Senior (7+ yrs),Bachelors,Pune,Tier 1,Full-time,E-Commerce,Female,30.1,26.54,26.26
+SAL-0555,Accountant,"Tally, Auditing",2,1.5,Entry (0-2 yrs),Masters,Bengaluru,Tier 1,Contract,Healthcare,Female,5.3,7.871,6.716
+SAL-0313,Operations Associate,"Vendor Coordination, Inventory Management, MIS, SQL, Supply Chain",5,2.4,Mid (3-6 yrs),Diploma,Pune,Tier 1,Full-time,Consulting,Female,4.88,7.973,7.933
+SAL-0955,HR Executive,"Recruitment, Onboarding, Excel, Payroll, HRIS, Compliance",6,9.1,Senior (7+ yrs),Bachelors,Kochi,Tier 2,Contract,Healthcare,Male,11.75,14.45,15.11
+SAL-0463,Operations Associate,"Inventory Management, Excel",2,7.7,Senior (7+ yrs),Masters,Pune,Tier 1,Full-time,Logistics,Male,9.96,16.094,14.217
+SAL-0674,Customer Support Executive,"Excel, Ticketing, CRM, Communication",4,12.2,Senior (7+ yrs),Bachelors,Hyderabad,Tier 1,Full-time,Logistics,Female,13.19,15.346,15.014
+SAL-0034,Data Analyst,"Power BI, SQL",2,7.4,Senior (7+ yrs),Diploma,Mumbai,Tier 1,Full-time,E-Commerce,Male,14.47,16.902,16.802
+SAL-0032,Frontend Developer,"TypeScript, HTML/CSS",2,6.7,Senior (7+ yrs),Bachelors,Ahmedabad,Tier 2,Full-time,EdTech,Female,12.96,14.597,15.689
+SAL-0715,HR Executive,"HRIS, Excel, Recruitment",3,7.2,Senior (7+ yrs),Bachelors,Kochi,Tier 2,Full-time,Logistics,Female,8.06,13.253,13.446
+SAL-0303,Backend Engineer,"Redis, Microservices, Node.js",3,5.7,Mid (3-6 yrs),Bachelors,Kolkata,Tier 1,Part-time,FinTech,Female,12.59,15.388,19.029
+SAL-0468,Backend Engineer,"Microservices, Python, Redis, AWS, Node.js, Kubernetes, Docker",7,2.6,Mid (3-6 yrs),Diploma,Bengaluru,Tier 1,Full-time,Consulting,Female,12.91,13.766,12.827
+SAL-0295,HR Executive,"Payroll, Recruitment, Compliance",3,8.7,Senior (7+ yrs),Bachelors,Kochi,Tier 2,Full-time,EdTech,Female,10.34,13.831,14.404
+SAL-0549,DevOps Engineer,"Kubernetes, Docker",2,8.4,Senior (7+ yrs),Bachelors,Kolkata,Tier 1,Full-time,Consulting,Female,24.8,25.687,25.117
+SAL-0466,Software Engineer,"REST APIs, Java, AWS, Docker",4,0.9,Entry (0-2 yrs),Bachelors,Ahmedabad,Tier 2,Internship,E-Commerce,Female,1.82,2.191,2.387
+SAL-0110,Data Scientist,"SQL, Pandas",2,0.2,Entry (0-2 yrs),Bachelors,Hyderabad,Tier 1,Internship,Logistics,Male,2.08,2.065,2.591
+SAL-0078,Backend Engineer,"AWS, Redis, Python",3,7.5,Senior (7+ yrs),Bachelors,Kochi,Tier 2,Full-time,Manufacturing,Male,17.4,20.947,22.742
+SAL-0755,Data Scientist,"Pandas, Machine Learning, SQL, Scikit-learn",4,0.3,Entry (0-2 yrs),Bachelors,Bengaluru,Tier 1,Full-time,EdTech,Female,9.13,5.871,6.022
+SAL-0260,Data Scientist,"Scikit-learn, MLOps, NLP",3,9.0,Senior (7+ yrs),Masters,Pune,Tier 1,Full-time,FinTech,Female,40.44,34.52,30.696
+SAL-0083,QA Engineer,"Python, API Testing",2,12.3,Senior (7+ yrs),Bachelors,Pune,Tier 1,Full-time,EdTech,Male,22.08,24.32,21.815
+SAL-0496,Software Engineer,"SQL, Python, AWS, REST APIs, Java, System Design",6,6.9,Senior (7+ yrs),Masters,Kolkata,Tier 1,Full-time,Healthcare,Female,23.62,22.394,21.77
+SAL-0315,Accountant,"Tally, GST, Zoho Books, Excel, TDS",5,7.4,Senior (7+ yrs),Bachelors,Bengaluru,Tier 1,Full-time,EdTech,Male,14.24,13.311,12.704
+SAL-0329,Customer Support Executive,"Communication, Zendesk, Ticketing",3,1.5,Entry (0-2 yrs),Diploma,Jaipur,Tier 2,Full-time,IT & Software,Male,2.96,4.08,4.14
+SAL-0363,Backend Engineer,"Docker, Python, Kubernetes, Redis, Microservices, AWS",6,4.1,Mid (3-6 yrs),Bachelors,Pune,Tier 1,Full-time,Logistics,Female,15.6,15.456,13.908
+SAL-0484,Data Analyst,"Tableau, Python, Statistics, Excel, SQL, Power BI",6,7.8,Senior (7+ yrs),Bachelors,Delhi NCR,Tier 1,Full-time,IT & Software,Male,23.49,20.871,19.623
+SAL-0409,Data Analyst,"Power BI, Excel, Tableau, Data Cleaning, Python",5,6.2,Senior (7+ yrs),Diploma,Kolkata,Tier 1,Full-time,Logistics,Female,12.29,15.073,14.922
+SAL-0003,Backend Engineer,"Kubernetes, Node.js, Microservices, PostgreSQL, Redis, Python",6,0.9,Entry (0-2 yrs),Bachelors,Pune,Tier 1,Internship,Manufacturing,Female,2.06,1.91,2.023
+SAL-0102,Business Analyst,"SQL, Power BI, Jira, Requirements Gathering, Excel",5,0.5,Entry (0-2 yrs),Masters,Ahmedabad,Tier 2,Internship,EdTech,Male,1.8,1.865,2.695
+SAL-0352,UI/UX Designer,"Figma, Wireframing, User Research",3,10.0,Senior (7+ yrs),Bachelors,Jaipur,Tier 2,Contract,E-Commerce,Male,17.8,18.984,17.733
+SAL-0437,Frontend Developer,"Redux, JavaScript, Next.js, HTML/CSS, TypeScript",5,10.4,Senior (7+ yrs),PhD,Hyderabad,Tier 1,Full-time,Logistics,Female,31.93,23.579,22.485
+SAL-0248,QA Engineer,"Python, API Testing",2,2.8,Mid (3-6 yrs),Bachelors,Mumbai,Tier 1,Full-time,E-Commerce,Female,8.85,9.477,9.763
+SAL-0209,Customer Support Executive,"Zendesk, Escalation Handling",2,1.4,Entry (0-2 yrs),Bachelors,Kolkata,Tier 1,Full-time,EdTech,Male,3.25,4.473,4.705
+SAL-0006,Product Manager,"Roadmapping, User Research, Analytics, A/B Testing",4,5.7,Mid (3-6 yrs),Bachelors,Chennai,Tier 1,Full-time,EdTech,Male,26.49,29.029,28.604
+SAL-0055,HR Executive,"Excel, Payroll, Onboarding",3,11.3,Senior (7+ yrs),Diploma,Jaipur,Tier 2,Full-time,FinTech,Male,12.6,16.537,16.012
+SAL-0695,Data Scientist,"NLP, Python",2,9.5,Senior (7+ yrs),Masters,Jaipur,Tier 2,Full-time,E-Commerce,Female,30.15,28.245,27.62
+SAL-0836,Digital Marketing Specialist,"Google Analytics, Content Strategy, CRM",3,0.5,Entry (0-2 yrs),Masters,Chennai,Tier 1,Full-time,Healthcare,Male,4.27,5.344,6.024
+SAL-0614,Customer Support Executive,"Zendesk, Excel, Communication, Ticketing, CRM, Escalation Handling",6,9.0,Senior (7+ yrs),Diploma,Delhi NCR,Tier 1,Full-time,Consulting,Male,10.19,13.354,15.182
+SAL-0871,Software Engineer,"REST APIs, Python",2,0.7,Entry (0-2 yrs),Masters,Delhi NCR,Tier 1,Full-time,Consulting,Male,7.92,6.713,7.539
+SAL-0098,QA Engineer,"Selenium, CI/CD",2,1.9,Entry (0-2 yrs),Masters,Mumbai,Tier 1,Full-time,Healthcare,Male,8.4,8.443,7.858
+SAL-0629,Customer Support Executive,"CRM, Communication, Ticketing, Excel, Zendesk",5,8.9,Senior (7+ yrs),Bachelors,Jaipur,Tier 2,Full-time,E-Commerce,Male,8.02,13.259,12.508
+SAL-0205,HR Executive,"Excel, Recruitment, Payroll, HRIS, Compliance",5,2.3,Mid (3-6 yrs),Bachelors,Bengaluru,Tier 1,Full-time,Logistics,Male,7.16,6.922,7.269
+SAL-0334,Data Analyst,"Statistics, Data Cleaning, Python, SQL, Power BI, Tableau",6,10.2,Senior (7+ yrs),Bachelors,Mumbai,Tier 1,Full-time,Logistics,Male,23.54,26.086,24.221
+SAL-0693,Backend Engineer,"Kubernetes, Docker, Microservices, PostgreSQL, Redis, Node.js, AWS",7,0.3,Entry (0-2 yrs),Bachelors,Pune,Tier 1,Internship,Logistics,Male,1.8,2.173,2.337
+SAL-0921,Product Manager,"Product Strategy, User Research",2,11.8,Senior (7+ yrs),Bachelors,Mumbai,Tier 1,Contract,E-Commerce,Female,43.0,45.641,44.953
+SAL-0508,Operations Associate,"Excel, Supply Chain, SQL",3,12.0,Senior (7+ yrs),Masters,Mumbai,Tier 1,Full-time,FinTech,Male,24.61,18.422,17.277
+SAL-0469,Data Analyst,"SQL, Tableau, Statistics, Data Cleaning, Power BI, Python, Excel",7,5.4,Mid (3-6 yrs),Diploma,Ahmedabad,Tier 2,Full-time,Logistics,Male,9.99,13.272,14.166
+SAL-0833,QA Engineer,"Selenium, Postman, Python, Playwright, CI/CD, API Testing, SQL",7,8.5,Senior (7+ yrs),Masters,Kolkata,Tier 1,Full-time,Logistics,Male,20.28,21.021,18.755
+SAL-0026,Digital Marketing Specialist,"Meta Ads, SEO",2,11.5,Senior (7+ yrs),Bachelors,Chennai,Tier 1,Full-time,Healthcare,Male,18.37,18.836,16.707
+SAL-0085,HR Executive,"Payroll, Stakeholder Management, Recruitment, Onboarding",4,5.9,Mid (3-6 yrs),Masters,Jaipur,Tier 2,Contract,FinTech,Male,12.31,12.894,12.648
+SAL-0011,Digital Marketing Specialist,"Google Ads, Google Analytics, Meta Ads, Content Strategy",4,7.2,Senior (7+ yrs),Bachelors,Delhi NCR,Tier 1,Contract,E-Commerce,Female,14.01,16.009,15.815
+SAL-0378,Backend Engineer,"Docker, Microservices, Redis, PostgreSQL, Node.js, Kubernetes, Python",7,8.8,Senior (7+ yrs),Diploma,Kochi,Tier 2,Full-time,Consulting,Male,23.73,29.462,26.971
+SAL-0319,Data Analyst,"SQL, Tableau, Data Cleaning",3,6.9,Senior (7+ yrs),Bachelors,Kolkata,Tier 1,Full-time,Logistics,Male,14.46,13.989,14.881
+SAL-0528,Backend Engineer,"Kubernetes, AWS",2,6.1,Senior (7+ yrs),Masters,Mumbai,Tier 1,Full-time,Consulting,Female,23.51,22.578,25.504
+SAL-0498,Backend Engineer,"PostgreSQL, AWS, Node.js, Docker, Python",5,7.5,Senior (7+ yrs),Masters,Kochi,Tier 2,Full-time,Consulting,Female,21.15,27.113,24.36
+SAL-0520,HR Executive,"Excel, Compliance, Recruitment, Onboarding",4,0.5,Entry (0-2 yrs),Masters,Chennai,Tier 1,Full-time,E-Commerce,Male,5.4,4.728,4.878
+SAL-0454,Data Analyst,"Data Cleaning, Power BI, Tableau",3,11.0,Senior (7+ yrs),Bachelors,Hyderabad,Tier 1,Full-time,EdTech,Male,28.43,22.489,21.043
+SAL-0119,Customer Support Executive,"Excel, Escalation Handling, Zendesk, Ticketing",4,8.2,Senior (7+ yrs),Bachelors,Kolkata,Tier 1,Full-time,IT & Software,Female,8.36,8.586,9.045
+SAL-0347,Frontend Developer,"TypeScript, Next.js, JavaScript, HTML/CSS, React",5,1.9,Entry (0-2 yrs),Bachelors,Delhi NCR,Tier 1,Part-time,Manufacturing,Female,5.3,8.791,7.973
